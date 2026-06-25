@@ -18,7 +18,7 @@ t.hawkins1@snhu.edu
 
 Southern New Hampshire University
 
-Monday, April 20, 2026
+Thursday, June 25, 2026
 
 ---
 

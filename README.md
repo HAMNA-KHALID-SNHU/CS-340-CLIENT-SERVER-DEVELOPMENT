@@ -1,16 +1,24 @@
 # CS-340: Client / Server Development
 
-## Module 8: Portfolio Repository
+## Module 8
 
-**Submitted By:**
-Hamna Khalid
-[hamna.khalid@snhu.edu]
+## Github Repository
 
-**Submitted To:**
-Professor Timothy Hawkins
-[t.hawkins1@snhu.edu]
+### Submitted By:
 
-**Southern New Hampshire University**
+**Hamna Khalid**
+
+hamna.khalid@snhu.edu
+
+### Submitted To:
+
+**Professor Timothy Hawkins**
+
+t.hawkins1@snhu.edu 
+
+Southern New Hampshire University
+
+Monday, April 20, 2026
 
 ---
 
